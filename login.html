@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Care Connect - Login/Register</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f5f9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.container{
+    width:380px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    color:#0077b6;
+    margin-bottom:15px;
+}
+
+h3{
+    margin-top:10px;
+    color:#333;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#0077b6;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#005f8a;
+}
+
+hr{
+    margin:15px 0;
+}
+
+p{
+    text-align:center;
+    font-size:13px;
+    color:gray;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Care Connect</h2>
+
+    <!-- Register -->
+    <h3>Register</h3>
+    <form>
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Password">
+        <button type="submit">Register</button>
+    </form>
+
+    <hr>
+
+    <!-- Login -->
+    <h3>Login</h3>
+    <form>
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Password">
+        <button type="submit">Login</button>
+    </form>
+
+    <p>Emergency Healthcare Support System</p>
+    <script>
+document.querySelectorAll("form")[0].addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Registration Successful!");
+});
+
+document.querySelectorAll("form")[1].addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Login Successful!");
+});
+</script>
+
+</div>
+
+</body>
+</html>

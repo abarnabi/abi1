@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+                <path class="pulse-back" d="<title>Care Connect | Premium Emergency Healthcare & Support Platform</title>
+    <!-- Google Fonts Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Leaflet Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Premium Preloader -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="heartbeat-container">
+    <svg class="heartbeat" viewBox="0 0 500 100">
+        <path d="M0 50
+                 L80 50
+                 L100 50
+                 L120 20
+                 L140 80
+                 L160 10
+                 L180 50
+                 L500 50" />
+    </svg>
+</div>
+            <div class="brand-loader">
+                <h1>Care<span>Connect</span></h1>
+                <p>Initializing Secure Life-Support System...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navbar -->
+    <header class="navbar-header">
+        <div class="nav-backdrop" id="nav-backdrop"></div>
+        <nav class="navbar container">
+            <a href="#home" class="logo" id="nav-logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-square-h"></i>
+                    <span class="logo-pulse"></span>
+                </div>
+                <span>Care<span>Connect</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li class="active"><a href="#home" data-view="home-view"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#services" data-view="services-view"><i class="fa-solid fa-hand-holding-medical"></i> Services</a></li>
+                <li><a href="#emergency" data-view="emergency-view" class="emergency-link"><i class="fa-solid fa-truck-medical"></i> SOS Help</a></li>
+                <li><a href="#doctors" data-view="doctors-view"><i class="fa-solid fa-user-doctor"></i> Doctors</a></li>
+                <li><a href="#contact" data-view="contact-view"><i class="fa-solid fa-address-book"></i> Contact</a></li>
+                 <li><a href="login.html"><i class="fa-solid fa-user"></i> Login/Register</a></li>
+            </ul>
+
+            <div class="navbar-actions">
+                <!-- Theme Toggle Switch -->
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Light/Dark Mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <a href="#emergency" class="btn-sos-nav btn-danger" data-view="emergency-view">SOS</a>
+                <button class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Views (SPA layout) -->
+    <main class="main-container">
+        
+        <!-- ================= HOME VIEW ================= -->
+        <section id="home-view" class="view-section active-view">
+            <!-- Hero Landing Section -->
+            <div class="hero-section container">
+                <div class="hero-text">
+                    <div class="tagline-badge">
+                        <i class="fa-solid fa-circle-check"></i> 24/7 Smart Response Dispatched
+                    </div>
+                    <h1>Emergency Care, <br><span class="highlight-text">Anytime, Anywhere</span></h1>
+                    <p class="hero-desc">
+                        Connecting patients with hospitals, doctors, ambulances, and emergency services instantly.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#emergency" class="btn btn-primary btn-gradient" data-view="emergency-view">
+                            <i class="fa-solid fa-truck-lightning"></i> Get Emergency Help
+                        </a>
+                        <a href="#services" class="btn btn-outline" data-view="services-view">
+                            Explore Services <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <!-- Live Floating Badges -->
+                    <div class="floating-badges">
+                        <div class="float-badge">
+                            <div class="badge-icon red"><i class="fa-solid fa-clock"></i></div>
+                            <div class="badge-text">
+                                <h6>Response Time</h6>
+                                <p>&lt; 8 Minutes Avg</p>
+                            </div>
+                        </div>
+                        <div class="float-badge">
+                            <div class="badge-icon blue"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div class="badge-text">
+                                <h6>Verified Hospitals</h6>
+                                <p>120+ In Network</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-illustration">
+                    <div class="svg-container">
+                        <svg class="med-svg" viewBox="0 0 500 500" width="100%" height="100%">
+                            <defs>
+                                <!-- Gradients -->
+                                <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="rgba(0, 123, 255, 0.15)" />
+                                    <stop offset="100%" stop-color="rgba(0, 123, 255, 0)" />
+                                </radialGradient>
+                                <radialGradient id="emergencyGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="rgba(255, 77, 77, 0.12)" />
+                                    <stop offset="100%" stop-color="rgba(255, 77, 77, 0)" />
+                                </radialGradient>
+                                <linearGradient id="hospitalFacade" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#f1f5f9" stop-opacity="0.85" />
+                                </linearGradient>
+                                <linearGradient id="hospitalFacadeDark" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="#0f172a" stop-opacity="0.85" />
+                                </linearGradient>
+                                <linearGradient id="glassCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="rgba(255, 255, 255, 0.9)" />
+                                    <stop offset="100%" stop-color="rgba(255, 255, 255, 0.55)" />
+                                </linearGradient>
+                                <linearGradient id="glassCardGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="rgba(30, 41, 59, 0.9)" />
+                                    <stop offset="100%" stop-color="rgba(15, 23, 42, 0.75)" />
+                                </linearGradient>
+                                <linearGradient id="roadGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" stop-color="#64748b" />
+                                    <stop offset="100%" stop-color="#475569" />
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Background Glows -->
+                            <circle cx="360" cy="220" r="220" fill="url(#heroGlow)" />
+                            <circle cx="120" cy="180" r="160" fill="url(#emergencyGlow)" />
+
+                            <!-- Curved Roadway -->
+                            <path d="M 50 380 Q 150 360 220 310 T 360 275" fill="none" stroke="url(#roadGrad)" stroke-width="24" stroke-linecap="round" opacity="0.8" />
+                            <!-- Lane marking (dotted line) -->
+                            <path d="M 50 380 Q 150 360 220 310 T 360 275" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="8, 6" opacity="0.6" />
+
+                            <!-- Hospital Radar Pulse Waves -->
+                            <circle cx="360" cy="275" r="15" fill="none" stroke="#007BFF" stroke-width="1.5" class="hospital-sonar-ring" />
+                            <circle cx="360" cy="275" r="15" fill="none" stroke="#007BFF" stroke-width="1.5" class="hospital-sonar-ring delay-1" />
+
+                            <!-- State-of-the-Art Hospital Building (Right Side) -->
+                            <!-- Back tower -->
+                            <rect x="330" y="80" width="80" height="180" rx="10" fill="url(#hospitalFacade)" stroke="rgba(0,123,255,0.15)" stroke-width="2" class="facade-light" />
+                            <rect x="330" y="80" width="80" height="180" rx="10" fill="url(#hospitalFacadeDark)" stroke="rgba(255,255,255,0.06)" stroke-width="2" class="facade-dark" />
+                            <!-- Front clinic wing -->
+                            <rect x="300" y="140" width="100" height="120" rx="8" fill="url(#hospitalFacade)" stroke="rgba(0,123,255,0.15)" stroke-width="2" class="facade-light" />
+                            <rect x="300" y="140" width="100" height="120" rx="8" fill="url(#hospitalFacadeDark)" stroke="rgba(255,255,255,0.06)" stroke-width="2" class="facade-dark" />
+
+                            <!-- Hospital Windows (Grid of squares) -->
+                            <g opacity="0.3">
+                                <!-- Windows Back Tower -->
+                                <rect x="345" y="100" width="12" height="12" rx="2" fill="#007BFF" class="window-glow" />
+                                <rect x="385" y="100" width="12" height="12" rx="2" fill="#007BFF" class="window-glow-alt" />
+                                <rect x="345" y="130" width="12" height="12" rx="2" fill="#007BFF" />
+                                <rect x="385" y="130" width="12" height="12" rx="2" fill="#007BFF" class="window-glow" />
+                                <rect x="345" y="160" width="12" height="12" rx="2" fill="#007BFF" class="window-glow-alt" />
+                                <rect x="385" y="160" width="12" height="12" rx="2" fill="#007BFF" />
+                                <!-- Windows Front Wing -->
+                                <rect x="315" y="160" width="10" height="10" rx="2" fill="#007BFF" class="window-glow" />
+                                <rect x="345" y="160" width="10" height="10" rx="2" fill="#007BFF" />
+                                <rect x="375" y="160" width="10" height="10" rx="2" fill="#007BFF" class="window-glow-alt" />
+                                <rect x="315" y="190" width="10" height="10" rx="2" fill="#007BFF" />
+                                <rect x="345" y="190" width="10" height="10" rx="2" fill="#007BFF" class="window-glow" />
+                                <rect x="375" y="190" width="10" height="10" rx="2" fill="#007BFF" />
+                            </g>
+
+                            <!-- Emergency Sign on Building -->
+                            <rect x="310" y="235" width="80" height="16" rx="4" fill="#FF4D4D" />
+                            <text x="350" y="247" font-family="Poppins" font-size="8" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">EMERGENCY</text>
+
+                            <!-- Glowing Medical Cross Emblem on Tower -->
+                            <circle cx="370" cy="115" r="16" fill="#FF4D4D" filter="drop-shadow(0px 0px 8px rgba(255,77,77,0.6))" />
+                            <path d="M370,105 V125 M360,115 H380" stroke="white" stroke-width="5" stroke-linecap="round" />
+
+                            <!-- Hospital Heli-pad markup on top -->
+                            <line x1="335" y1="80" x2="405" y2="80" stroke="#94a3b8" stroke-width="2" />
+                            <circle cx="370" cy="80" r="10" fill="none" stroke="#94a3b8" stroke-width="1" />
+                            <text x="370" y="83" font-family="Poppins" font-size="8" font-weight="700" fill="#94a3b8" text-anchor="middle">H</text>
+
+                            <!-- Professional Doctor Illustration panel (Left Side) -->
+                            <g transform="translate(40, 60)" filter="drop-shadow(0px 10px 25px rgba(0,0,0,0.05))">
+                                <!-- Telemedicine Screen / Backdrop -->
+                                <rect x="0" y="0" width="150" height="190" rx="16" fill="url(#glassCardGrad)" stroke="rgba(0,123,255,0.18)" stroke-width="2" class="hud-glass" />
+                                <rect x="0" y="0" width="150" height="190" rx="16" fill="url(#glassCardGradDark)" stroke="rgba(255,255,255,0.06)" stroke-width="2" class="hud-glass-dark" />
+                                
+                                <!-- Inner Camera indicator -->
+                                <circle cx="75" cy="12" r="3" fill="#64748b" />
+                                <circle cx="75" cy="12" r="1" fill="#007BFF" />
+
+                                <!-- Telehealth Grid lines -->
+                                <g opacity="0.1" stroke="#007BFF" stroke-width="1">
+                                    <line x1="10" y1="30" x2="140" y2="30" />
+                                    <line x1="10" y1="65" x2="140" y2="65" />
+                                    <line x1="10" y1="100" x2="140" y2="100" />
+                                    <line x1="10" y1="135" x2="140" y2="135" />
+                                </g>
+
+                                <!-- Vector Doctor Drawing -->
+                                <g transform="translate(30, 35)">
+                                    <!-- Doctor Coat / Body -->
+                                    <path d="M15,110 L75,110 C75,80 65,75 55,68 L50,55 L40,55 L35,68 C25,75 15,80 15,110 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" class="facade-light" />
+                                    <path d="M15,110 L75,110 C75,80 65,75 55,68 L50,55 L40,55 L35,68 C25,75 15,80 15,110 Z" fill="#334155" stroke="#475569" stroke-width="1.5" class="facade-dark" />
+                                    <!-- Blue Scrub inner shirt -->
+                                    <path d="M38,62 L52,62 L45,75 Z" fill="#007BFF" />
+                                    <!-- Doctor Head -->
+                                    <circle cx="45" cy="38" r="18" fill="#ffedd5" stroke="#fdba74" stroke-width="1.5" />
+                                    <!-- Hair -->
+                                    <path d="M27,34 C27,24 35,20 45,20 C55,20 63,24 63,34 C63,34 60,25 45,25 C30,25 27,34 27,34 Z" fill="#1e293b" />
+                                    <!-- Glasses -->
+                                    <rect x="33" y="32" width="10" height="7" rx="1" fill="none" stroke="#475569" stroke-width="1.5" />
+                                    <rect x="47" y="32" width="10" height="7" rx="1" fill="none" stroke="#475569" stroke-width="1.5" />
+                                    <line x1="43" y1="35" x2="47" y2="35" stroke="#475569" stroke-width="1.5" />
+                                    <!-- Stethoscope -->
+                                    <path d="M35,60 C35,70 55,70 55,60" fill="none" stroke="#64748b" stroke-width="2" />
+                                    <path d="M45,70 V82" fill="none" stroke="#64748b" stroke-width="2" />
+                                    <circle cx="45" cy="85" r="4" fill="#007BFF" />
+                                </g>
+
+                                <!-- Text badge in Doctor box -->
+                                <rect x="25" y="150" width="100" height="24" rx="12" fill="rgba(0, 123, 255, 0.12)" stroke="rgba(0, 123, 255, 0.2)" stroke-width="1" />
+                                <text x="75" y="166" font-family="Poppins" font-size="9" font-weight="700" fill="#007BFF" text-anchor="middle">MD Consultation</text>
+                            </g>
+
+                            <!-- Connecting Telemetry Waves (Doctor -> Hospital) -->
+                            <path d="M 190,150 Q 240,110 300,160" fill="none" stroke="#007BFF" stroke-width="2.5" stroke-dasharray="6, 5" class="telemetry-connect-pulse" />
+
+                            <!-- Animated Ambulance Vehicle Group -->
+                            <!-- Starts at (50,380) and follows curve to (360,275) -->
+                            <g class="hero-ambulance-group">
+                                <!-- Shadow -->
+                                <ellipse cx="0" cy="11" rx="22" ry="4" fill="rgba(0,0,0,0.18)" />
+                                <!-- Car wheels -->
+                                <circle cx="-12" cy="10" r="5" fill="#1e293b" />
+                                <circle cx="-12" cy="10" r="2.5" fill="#cbd5e1" />
+                                <circle cx="12" cy="10" r="5" fill="#1e293b" />
+                                <circle cx="12" cy="10" r="2.5" fill="#cbd5e1" />
+                                <!-- Ambulance Cabin body -->
+                                <rect x="-20" y="-12" width="40" height="21" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+                                <!-- Emergency Red Stripe -->
+                                <rect x="-20" y="-4" width="40" height="4" fill="#FF4D4D" />
+                                <!-- Windshield -->
+                                <path d="M12,-10 L19,-4 L19,5 L11,5 Z" fill="#93c5fd" opacity="0.8" stroke="#60a5fa" stroke-width="1" />
+                                <!-- Medical Cross on vehicle side -->
+                                <rect x="-6" y="-8" width="10" height="3" fill="#FF4D4D" />
+                                <rect x="-2.5" y="-11.5" width="3" height="10" fill="#FF4D4D" />
+                                
+                                <!-- Sirens on top -->
+                                <circle cx="-6" cy="-14" r="3" class="ambulance-siren-red" />
+                                <circle cx="6" cy="-14" r="3" class="ambulance-siren-blue" />
+                            </g>
+
+                            <!-- Modern Dashboard HUD details floating around -->
+                            <!-- HUD 1: ICU Beds availability stats -->
+                            <g class="hud-floating-badge-1" filter="drop-shadow(0px 8px 16px rgba(0,0,0,0.05))">
+                                <rect x="20" y="270" width="120" height="50" rx="10" fill="url(#glassCardGrad)" stroke="rgba(255,255,255,0.6)" stroke-width="1" class="hud-glass" />
+                                <rect x="20" y="270" width="120" height="50" rx="10" fill="url(#glassCardGradDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" class="hud-glass-dark" />
+                                <circle cx="38" cy="295" r="10" fill="rgba(0,123,255,0.1)" />
+                                <text x="38" y="299" font-family="FontAwesome" font-size="10" fill="#007BFF" text-anchor="middle">&#xf0f1;</text>
+                                <text x="56" y="291" font-family="Poppins" font-size="8" font-weight="700" fill="var(--text-primary)" class="hud-txt">ICU RESECTION</text>
+                                <text x="56" y="303" font-family="Poppins" font-size="8" fill="var(--text-secondary)" class="hud-subtxt">2 Rooms Reserved</text>
+                            </g>
+
+                            <!-- HUD 2: Route status details -->
+                            <g class="hud-floating-badge-2" filter="drop-shadow(0px 8px 16px rgba(0,0,0,0.05))">
+                                <rect x="180" y="410" width="150" height="50" rx="10" fill="url(#glassCardGrad)" stroke="rgba(255,255,255,0.6)" stroke-width="1" class="hud-glass" />
+                                <rect x="180" y="410" width="150" height="50" rx="10" fill="url(#glassCardGradDark)" stroke="rgba(255,255,255,0.05)" stroke-width="1" class="hud-glass-dark" />
+                                <circle cx="200" cy="435" r="10" fill="rgba(255,77,77,0.1)" />
+                                <text x="200" y="439" font-family="FontAwesome" font-size="10" fill="#FF4D4D" text-anchor="middle">&#xf0f9;</text>
+                                <text x="218" y="431" font-family="Poppins" font-size="8" font-weight="700" fill="var(--text-primary)" class="hud-txt">AMBULANCE CC-08</text>
+                                <text x="218" y="443" font-family="Poppins" font-size="8" fill="#FF4D4D" font-weight="700">En Route • ETA 4 Min</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Emergency Statistics Dashboard -->
+            <div class="stats-dashboard container">
+                <div class="dashboard-header text-center">
+                    <span class="section-tag red">LIVE MONITORING</span>
+                    <h2>Emergency Dispatch Dashboard</h2>
+                    <p>Real-time statistics of our active response and hospital integration network.</p>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon red"><i class="fa-solid fa-truck-medical"></i></div>
+                        <div class="stat-info">
+                            <h3 class="counter" data-target="42">0</h3>
+                            <p>Active Ambulances On Duty</p>
+                        </div>
+                        <div class="stat-status live-glow"><span class="glow-dot red"></span> Live Dispatching</div>
+                    </div>
+                    
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon blue"><i class="fa-solid fa-user-doctor"></i></div>
+                        <div class="stat-info">
+                            <h3 class="counter" data-target="156">0</h3>
+                            <p>On-Call Emergency Doctors</p>
+                        </div>
+                        <div class="stat-status live-glow"><span class="glow-dot green"></span> Connected</div>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon green"><i class="fa-solid fa-hospital-user"></i></div>
+                        <div class="stat-info">
+                            <h3 class="counter" data-target="2419">0</h3>
+                            <p>Successful Critical Admissions</p>
+                        </div>
+                        <div class="stat-status text-safe"><i class="fa-solid fa-circle-check"></i> 99.4% Success Rate</div>
+                    </div>
+
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon yellow"><i class="fa-solid fa-headset"></i></div>
+                        <div class="stat-info">
+                            <h3><span class="counter" data-target="7.4">0</span>s</h3>
+                            <p>Average SOS Call Pickup</p>
+                        </div>
+                        <div class="stat-status text-warning"><i class="fa-solid fa-bolt"></i> Instant Connection</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Service Access Section -->
+            <div class="quick-access-section container">
+                <div class="quick-access-grid">
+                    <div class="quick-card glass-card red-hover">
+                        <div class="card-bg-glow"></div>
+                        <i class="fa-solid fa-kit-medical card-icon"></i>
+                        <h4>Immediate SOS Rescue</h4>
+                        <p>One-tap emergency ambulance request. Tracks location and dispatches nearest paramedic.</p>
+                        <a href="#emergency" class="btn-text-arrow" data-view="emergency-view">Trigger Rescue Protocol <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    
+                    <div class="quick-card glass-card blue-hover">
+                        <div class="card-bg-glow"></div>
+                        <i class="fa-solid fa-user-md card-icon"></i>
+                        <h4>Consult Medical Experts</h4>
+                        <p>Find available virtual clinicians. Video consult within 15 minutes for prescription and guidance.</p>
+                        <a href="#doctors" class="btn-text-arrow" data-view="doctors-view">Find a Doctor <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+
+                    <div class="quick-card glass-card green-hover">
+                        <div class="card-bg-glow"></div>
+                        <i class="fa-solid fa-map-location-dot card-icon"></i>
+                        <h4>Locate Care Hubs</h4>
+                        <p>Find partner hospital beds, ICU capacity, and specialized trauma centers around you.</p>
+                        <a href="#services" class="btn-text-arrow" data-view="services-view">Search Hospital Beds <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nearby Hospitals Section -->
+            <div class="hospitals-section container">
+                <div class="section-header-split">
+                    <div>
+                        <span class="section-tag blue">INTEGRATED CARE HUBS</span>
+                        <h2>Nearby Emergency Network</h2>
+                        <p>Locate accredited trauma centers and hospitals. Filter by current occupancy and distance.</p>
+                    </div>
+                    <div class="hospital-filter-tabs">
+                        <button class="filter-tab active" data-filter="all">All Hospitals</button>
+                        <button class="filter-tab" data-filter="low-occupancy">ICU Available (&lt;80%)</button>
+                        <button class="filter-tab" data-filter="close">Near Me (&lt;5km)</button>
+                    </div>
+                </div>
+
+                <div class="hospitals-grid-layout">
+                    <!-- Cards Grid -->
+                    <div class="hospitals-cards-list" id="hospitals-list">
+                        <!-- Hospital Card 1 -->
+                        <div class="hospital-item glass-card" data-occupancy="65" data-distance="2.4">
+                            <div class="card-header-badge">
+                                <span class="badge-status safe">ICU Beds Free (65% Full)</span>
+                                <span class="badge-dist"><i class="fa-solid fa-location-arrow"></i> 2.4 km</span>
+                            </div>
+                            <h3>City General Hospital & Trauma Center</h3>
+                            <p class="hospital-specialties"><i class="fa-solid fa-heart-pulse"></i> Cardiology, Neurology, ICU, Pediatric ER</p>
+                            <p class="hospital-address"><i class="fa-solid fa-map-pin"></i> 450 Healthcare Blvd, Metro Area</p>
+                            <div class="hospital-footer-actions">
+                                <a href="tel:18005550101" class="btn btn-sm btn-outline"><i class="fa-solid fa-phone"></i> Call ER</a>
+                                <button class="btn btn-sm btn-primary get-route-btn" data-lat="40.7128" data-lng="-74.0060" data-name="City General Hospital">Route Ambulance</button>
+                            </div>
+                        </div>
+
+                        <!-- Hospital Card 2 -->
+                        <div class="hospital-item glass-card" data-occupancy="88" data-distance="4.1">
+                            <div class="card-header-badge">
+                                <span class="badge-status alert">High Occupancy (88% Full)</span>
+                                <span class="badge-dist"><i class="fa-solid fa-location-arrow"></i> 4.1 km</span>
+                            </div>
+                            <h3>St. Jude Specialty Care Hospital</h3>
+                            <p class="hospital-specialties"><i class="fa-solid fa-brain"></i> Stroke Care, Burns, Orthopedic Trauma</p>
+                            <p class="hospital-address"><i class="fa-solid fa-map-pin"></i> 102 Pine Crest Way, North Sector</p>
+                            <div class="hospital-footer-actions">
+                                <a href="tel:18005550102" class="btn btn-sm btn-outline"><i class="fa-solid fa-phone"></i> Call ER</a>
+                                <button class="btn btn-sm btn-primary get-route-btn" data-lat="40.7250" data-lng="-74.0100" data-name="St. Jude Specialty Care">Route Ambulance</button>
+                            </div>
+                        </div>
+
+                        <!-- Hospital Card 3 -->
+                        <div class="hospital-item glass-card" data-occupancy="50" data-distance="6.8">
+                            <div class="card-header-badge">
+                                <span class="badge-status safe">ICU Beds Free (50% Full)</span>
+                                <span class="badge-dist"><i class="fa-solid fa-location-arrow"></i> 6.8 km</span>
+                            </div>
+                            <h3>Metro Cardiac Institute & Hospital</h3>
+                            <p class="hospital-specialties"><i class="fa-solid fa-dna"></i> Advanced Cardiac Wing, Thoracic ER, Trauma</p>
+                            <p class="hospital-address"><i class="fa-solid fa-map-pin"></i> 89 Blue Ridge Rd, Southern Hills</p>
+                            <div class="hospital-footer-actions">
+                                <a href="tel:18005550103" class="btn btn-sm btn-outline"><i class="fa-solid fa-phone"></i> Call ER</a>
+                                <button class="btn btn-sm btn-primary get-route-btn" data-lat="40.7010" data-lng="-73.9980" data-name="Metro Cardiac Institute">Route Ambulance</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Live Location Tracking Map -->
+                    <div class="hospitals-map-mock glass-card">
+                        <div class="map-header">
+                            <div>
+                                <div class="map-title"><i class="fa-solid fa-earth-americas"></i> Live Location Tracking</div>
+                                <div class="gps-status"><i class="fa-solid fa-circle"></i> GPS Feed Online</div>
+                            </div>
+                            <div class="map-actions">
+                                <button id="live-map-locate-btn" class="btn btn-sm btn-outline" type="button"><i class="fa-solid fa-location-crosshairs"></i> Track My Location</button>
+                                <button id="live-map-nearest-btn" class="btn btn-sm btn-primary" type="button"><i class="fa-solid fa-hospital"></i> Nearest Hospital</button>
+                            </div>
+                        </div>
+                        <div class="map-body">
+                            <div id="live-map" class="live-map" aria-label="Live hospital map"></div>
+                            <div id="route-overlay-details" class="map-overlay-card">
+                                <h6>Tracking your live position…</h6>
+                                <p>Enable location access to load nearby hospitals and estimated routes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Doctors Slider Section -->
+            <div class="featured-docs-section container">
+                <div class="text-center">
+                    <span class="section-tag blue">VIRTUAL CONSULTATION</span>
+                    <h2>Featured Specialists On Duty</h2>
+                    <p>Consult with board-certified trauma and emergency physicians available online right now.</p>
+                </div>
+                
+                <div class="docs-carousel-container">
+                    <div class="doc-showcase-grid">
+                        <div class="doc-card glass-card">
+                            <div class="doc-img-container">
+                                <div class="doc-img-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                                <span class="doc-status online">Online</span>
+                            </div>
+                            <h4>Dr. Evelyn Carter</h4>
+                            <p class="doc-specialty">Emergency Medicine & Trauma</p>
+                            <div class="doc-rating">
+                                <i class="fa-solid fa-star"></i> 4.9 <span>(140+ reviews)</span>
+                            </div>
+                            <span class="avail-badge">Available in 10 mins</span>
+                            <button class="btn btn-sm btn-primary consult-btn-trigger" data-doc="Dr. Evelyn Carter">Consult Now</button>
+                        </div>
+                        
+                        <div class="doc-card glass-card">
+                            <div class="doc-img-container">
+                                <div class="doc-img-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                                <span class="doc-status online">Online</span>
+                            </div>
+                            <h4>Dr. Marcus Vance</h4>
+                            <p class="doc-specialty">Cardiologist (ER Wing)</p>
+                            <div class="doc-rating">
+                                <i class="fa-solid fa-star"></i> 4.8 <span>(98 reviews)</span>
+                            </div>
+                            <span class="avail-badge">Available in 15 mins</span>
+                            <button class="btn btn-sm btn-primary consult-btn-trigger" data-doc="Dr. Marcus Vance">Consult Now</button>
+                        </div>
+
+                        <div class="doc-card glass-card">
+                            <div class="doc-img-container">
+                                <div class="doc-img-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                                <span class="doc-status busy">In Surgery</span>
+                            </div>
+                            <h4>Dr. Sarah Lin</h4>
+                            <p class="doc-specialty">Pediatric Critical Care</p>
+                            <div class="doc-rating">
+                                <i class="fa-solid fa-star"></i> 5.0 <span>(210 reviews)</span>
+                            </div>
+                            <span class="avail-badge text-gray">Back at 22:30</span>
+                            <button class="btn btn-sm btn-outline consult-btn-trigger" data-doc="Dr. Sarah Lin" disabled>Book Later</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Patient Testimonials Carousel -->
+            <div class="testimonials-section container">
+                <div class="text-center">
+                    <span class="section-tag red">HEARTFELT FEEDBACK</span>
+                    <h2>What Our Patients Say</h2>
+                    <p>Read inspiring feedback from people whose lives were impacted in crucial moments.</p>
+                </div>
+                
+                <div class="testimonial-slider">
+                    <!-- Slides Container -->
+                    <div class="testimonial-container">
+                        <div class="test-slide active">
+                            <div class="test-card glass-card">
+                                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>"The 8-minute promise is real. When my husband suffered cardiac arrest, I pressed the SOS button on Care Connect. The ambulance arrived in 7 minutes and 20 seconds. Paramedics were outstanding. Saved his life!"</p>
+                                <div class="test-user">
+                                    <div class="user-avatar-fallback">MC</div>
+                                    <div class="user-info">
+                                        <h5>Margaret C.</h5>
+                                        <span>Oakwood Suburbs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="test-slide">
+                            <div class="test-card glass-card">
+                                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>"The live coverage map helped us identify which local ICU center had beds available when my daughter had a severe allergy flare-up. Finding City General saved us hours of driving and waiting. Truly revolutionary."</p>
+                                <div class="test-user">
+                                    <div class="user-avatar-fallback">DL</div>
+                                    <div class="user-info">
+                                        <h5>David L.</h5>
+                                        <span>Downtown Plaza</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="test-slide">
+                            <div class="test-card glass-card">
+                                <div class="quote-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>"Virtual consult was immediate. I was panic-stricken about post-op stitches bleeding. Within 5 minutes, Dr. Carter reviewed my video feed, comforted me, and walked me through clean dressing. Superb app!"</p>
+                                <div class="test-user">
+                                    <div class="user-avatar-fallback">AN</div>
+                                    <div class="user-info">
+                                        <h5>Aisha N.</h5>
+                                        <span>West End</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide Dots Indicator -->
+                    <div class="testimonial-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion Section -->
+            <div class="faq-section container">
+                <div class="text-center">
+                    <span class="section-tag blue">COMMON ENQUIRIES</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Everything you need to know about the Care Connect operations and platform features.</p>
+                </div>
+                
+                <div class="faq-accordion">
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>How does Care Connect guarantee under-8-minute dispatch?</h3>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We partner directly with private ambulance services and state trauma response teams. Our AI-driven coordinator routes the closest responsive crew based on live GPS tracking, bypassing traditional call queues to secure immediate dispatch within 10-15 seconds.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>Is my medical and location data secure?</h3>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, absolutely. Care Connect utilizes end-to-end industry-standard encryption for your location coordinates and health profiles. Data is transmitted securely only to the responding paramedics and the receiving hospital emergency wing.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>Do I need to pay for the SOS ambulance dispatch?</h3>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Emergency dispatches are covered by partner healthcare insurance programs. If you don't have linked insurance, standard transport charges apply later. No immediate payment is required to trigger or receive emergency care.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>Can I use the app for regular doctor consults?</h3>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes. Aside from emergency support, Care Connect features an appointment scheduler for routine clinical consultations, prescription refills, and virtual check-ins with our listed doctors.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Contact Banner -->
+            <div class="contact-banner container">
+                <div class="banner-inner glass-card">
+                    <div class="banner-glow-circle"></div>
+                    <div class="banner-content">
+                        <h2>Facing a Life-Threatening Situation?</h2>
+                        <p>Speak directly to our emergency dispatch doctors. Our response hotline is open 24 hours a day, 7 days a week.</p>
+                    </div>
+                    <div class="banner-actions">
+                        <a href="tel:18005550199" class="btn btn-danger btn-call"><i class="fa-solid fa-phone-flip"></i> Call 1-800-555-0199</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SERVICES VIEW ================= -->
+        <section id="services-view" class="view-section container">
+            <div class="view-header text-center">
+                <span class="section-tag blue">OUR SERVICES</span>
+                <h1>Emergency Care & Support Services</h1>
+                <p>Explore the full suite of healthcare systems integrated within Care Connect.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon red"><i class="fa-solid fa-truck-medical"></i></div>
+                    <h3>Ambulance Booking</h3>
+                    <p>Instant dispatch of GPS-tracked advanced life support vehicles. Choose specialized ambulance models based on patients' immediate conditions.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="Ambulance Booking">Learn More</button>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon blue"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3>Doctor Consultation</h3>
+                    <p>Direct virtual connection to certified ER consultants, cardiologists, and pediatric specialists. Instant treatment instructions in critical hours.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="Doctor Consultation">Learn More</button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon green"><i class="fa-solid fa-kit-medical"></i></div>
+                    <h3>Emergency Assistance</h3>
+                    <p>Step-by-step interactive first aid procedures and voice-guided stabilization instructions for CPR, bleeding, choking, and fractures.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="Emergency Assistance">Learn More</button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon blue"><i class="fa-solid fa-notes-medical"></i></div>
+                    <h3>Online Medical Support</h3>
+                    <p>Digital dashboard to securely store, export, and transmit emergency health history, allergy sheets, and medication records to caretakers.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="Online Medical Support">Learn More</button>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon yellow"><i class="fa-solid fa-phone-volume"></i></div>
+                    <h3>24/7 Helpline</h3>
+                    <p>Always active secure VOIP emergency line connecting directly to clinical nursing teams for immediate health assessment and triage.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="24/7 Helpline">Learn More</button>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="service-card glass-card">
+                    <div class="card-bg-glow"></div>
+                    <div class="service-icon green"><i class="fa-solid fa-hospital"></i></div>
+                    <h3>Nearby Hospital Finder</h3>
+                    <p>Live occupancy monitoring and reservation capability. Track waiting queues and reserve ICU units or trauma suites before arrival.</p>
+                    <button class="btn btn-sm btn-primary service-detail-trigger" data-service="Nearby Hospital Finder">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= EMERGENCY HELP VIEW ================= -->
+        <section id="emergency-view" class="view-section container">
+            <div class="emergency-layout-grid">
+                
+                <!-- SOS Configuration Panel -->
+                <div class="emergency-form-panel glass-card">
+                    <h2>SOS Emergency Console</h2>
+                    <p class="panel-desc">Submit your details to dispatch an ICU-equipped response vehicle or press the SOS button to instantly dispatch using current coordinates.</p>
+                    
+                    <form id="sos-request-form" class="sos-form">
+                        <div class="form-group">
+                            <label for="emergency-category"><i class="fa-solid fa-triangle-exclamation"></i> Emergency Category</label>
+                            <select id="emergency-category" required>
+                                <option value="" disabled selected>Select emergency type...</option>
+                                <option value="Cardiac / Chest Pain">Cardiac / Chest Pain</option>
+                                <option value="Accident / Trauma Injury">Accident / Trauma Injury</option>
+                                <option value="Severe Breathing Issue">Severe Breathing Issue</option>
+                                <option value="Neurological / Stroke">Neurological / Stroke</option>
+                                <option value="Other Medical Crisis">Other Medical Crisis</option>
+                            </select>
+                        </div>
+                        
+                        <div class="location-section">
+    <label>Live Location / Address</label>
+
+    <div class="location-display">
+        <p id="locationText">
+            Click the button to get your current location
+        </p>
+
+        <button id="getLocationBtn" onclick="getCurrentLocation()">
+            📍 Get Live Location
+        </button>
+    </div>
+</div>
+                        <div class="form-group">
+                            <label for="patient-symptoms"><i class="fa-solid fa-clipboard-question"></i> Describe Key Symptoms / Details</label>
+                            <textarea id="patient-symptoms" placeholder="Brief details: patient age, conscious state, visible trauma, etc." rows="3"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-phone"><i class="fa-solid fa-phone"></i> Responder Phone Number</label>
+                            <input type="tel" id="contact-phone" placeholder="Emergency call-back number" required>
+                        </div>
+
+                       <button id="ambulanceBtn">🚑 Request Ambulance</button>
+
+
+
+
+
+
+
+
+
+
+
+                       
+                    </form>
+                </div>
+
+                <!-- SOS Panic Pulse Button Section -->
+                <div class="emergency-panic-panel glass-card text-center">
+                    <div class="panic-header">
+                        <span class="live-tag"><span class="glow-dot red"></span> READY FOR SOS DISPATCH</span>
+                        <h2>One-Tap Rescue</h2>
+                        <p>Press and hold the button below for 3 seconds to trigger immediate GPS dispatch protocol.</p>
+                    </div>
+
+                    <div class="sos-trigger-container">
+                        <!-- Pulse Rings -->
+                        <div class="sos-pulse-ring delay-1"></div>
+                        <div class="sos-pulse-ring delay-2"></div>
+                        <div class="sos-pulse-ring delay-3"></div>
+                        
+                        <!-- SOS Button -->
+                        <button id="sos-panic-btn" class="sos-panic-btn">
+                            <span class="sos-text">SOS</span>
+                            <span class="sos-subtext">PRESS & HOLD</span>
+                        </button>
+                    </div>
+
+                    <!-- Countdown feedback -->
+                    <div id="sos-countdown-feedback" class="countdown-lbl"></div>
+
+                    <div class="panic-footer">
+                        <button id="stop-alarm-btn" class="stop-alarm-btn" type="button">Stop Alarm</button>
+                        <p class="text-safe"><i class="fa-solid fa-lock"></i> Encrypted GPS Transmission</p>
+                    </div>
+                    <div id="emergency-popup" class="emergency-popup hidden" aria-live="assertive">
+                        <div class="emergency-popup-card">
+                            <h3><i class="fa-solid fa-circle-radiation"></i> Emergency Alert Sent Successfully!</h3>
+                            <p>Ambulance dispatch protocol has been activated. Siren and vibration are now live.</p>
+                            <button id="close-emergency-popup" class="btn btn-sm btn-danger" type="button">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ambulance Live Dispatch Tracking Panel (Initially hidden, revealed on SOS activation) -->
+            <div id="ambulance-tracking-panel" class="tracking-panel-card glass-card hidden">
+                <div class="tracking-header">
+                    <div class="tracking-title">
+                        <span class="pulse-icon red"><i class="fa-solid fa-truck-lightning"></i></span>
+                        <div>
+                            <h4>Active Dispatch Protocol: #CC-9081</h4>
+                            <p id="tracking-status-text">Locating nearest response crew...</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-sm btn-outline btn-cancel-sos" id="cancel-sos-btn">Cancel SOS Request</button>
+                </div>
+
+                <div class="tracking-content">
+                    <!-- Progress Bar -->
+                    <div class="tracking-status-bar">
+                        <div class="status-step active" id="step-received">
+                            <div class="step-dot"><i class="fa-solid fa-check"></i></div>
+                            <span>SOS Received</span>
+                        </div>
+                        <div class="status-step" id="step-dispatched">
+                            <div class="step-dot">2</div>
+                            <span>Dispatched</span>
+                        </div>
+                        <div class="status-step" id="step-enroute">
+                            <div class="step-dot">3</div>
+                            <span>En Route</span>
+                        </div>
+                        <div class="status-step" id="step-arrived">
+                            <div class="step-dot">4</div>
+                            <span>Arrived</span>
+                        </div>
+                    </div>
+
+                    <!-- Tracking Info Columns -->
+                    <div class="tracking-info-grid">
+                        <div class="tracking-card-detail">
+                            <h6>Ambulance Details</h6>
+                            <p class="highlight-val" id="tracking-crew-id">Crew ID: ER-Ambulance #12</p>
+                            <p>Advanced Life Support Unit (ALS)</p>
+                            <p id="tracking-crew-contact"><i class="fa-solid fa-phone"></i> +1 (800) 555-0144</p>
+                        </div>
+                        <div class="tracking-card-detail text-right">
+                            <h6>Estimated ETA</h6>
+                            <p class="highlight-val red-text" id="tracking-eta-val">-- mins</p>
+                            <p id="tracking-distance-val">Distance: -- km</p>
+                            <p class="small-note">Firebase RTDB live feed • fallback simulation active if the DB URL is not configured.</p>
+                        </div>
+                    </div>
+
+                    <!-- Live Ambulance Tracking Map -->
+                    <div class="tracking-map-container">
+                        <div id="sos-live-map" class="sos-live-map" aria-label="Real-time ambulance tracking map"></div>
+                        <div class="tracking-overlay-banner">
+                            <span class="live-dot green"></span> Live GPS • nearest hospital route updates automatically
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DOCTORS VIEW ================= -->
+        <section id="doctors-view" class="view-section container">
+            <div class="view-header text-center">
+                <span class="section-tag blue">FIND PRACTITIONERS</span>
+                <h1>Emergency & Consultation Physicians</h1>
+                <p>Filter or search our global network of verified on-call medical practitioners.</p>
+            </div>
+            
+            <!-- Search & Filters -->
+            <div class="doctors-control-panel glass-card">
+                <div class="search-box-group">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="doctor-search-input" placeholder="Search doctors by name, specialty, or hospital...">
+                </div>
+                
+                <div class="specialty-tabs" id="specialty-tabs-list">
+                    <button class="spec-tab active" data-spec="all">All Specialties</button>
+                    <button class="spec-tab" data-spec="cardiology">Cardiology</button>
+                    <button class="spec-tab" data-spec="pediatrics">Pediatrics</button>
+                    <button class="spec-tab" data-spec="neurology">Neurology</button>
+                    <button class="spec-tab" data-spec="trauma">Trauma & ER</button>
+                </div>
+            </div>
+
+            <!-- Doctors Grid -->
+            <div class="doctors-grid" id="doctors-grid-list">
+                <!-- Doctor Card 1 -->
+                <div class="doctor-card-item glass-card" data-spec="trauma">
+                    <div class="doc-card-top">
+                        <div class="doc-avatar-container">
+                            <div class="doc-avatar-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                        </div>
+                        <div class="doc-card-info">
+                            <span class="specialty-tag">Trauma & ER</span>
+                            <h3>Dr. Evelyn Carter</h3>
+                            <span class="availability-status online">Available</span>
+                            <div class="rating-rating">
+                                <i class="fa-solid fa-star"></i> 4.9 <span>(142 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card-mid">
+                        <p class="hospital-affiliation"><i class="fa-solid fa-hospital"></i> City General Hospital</p>
+                        <p class="hospital-affiliation"><i class="fa-solid fa-location-dot"></i> 2.4 km away</p>
+                    </div>
+                    <div class="doc-card-bottom">
+                        <button class="btn btn-outline btn-sm book-consultation-btn" data-doc="Dr. Evelyn Carter" data-fee="$45">Book Consult</button>
+                        <button class="btn btn-primary btn-sm direct-call-btn" data-doc="Dr. Evelyn Carter"><i class="fa-solid fa-video"></i> Video Now</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="doctor-card-item glass-card" data-spec="cardiology">
+                    <div class="doc-card-top">
+                        <div class="doc-avatar-container">
+                            <div class="doc-avatar-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                        </div>
+                        <div class="doc-card-info">
+                            <span class="specialty-tag">Cardiology</span>
+                            <h3>Dr. Marcus Vance</h3>
+                            <span class="availability-status online">Available</span>
+                            <div class="rating-rating">
+                                <i class="fa-solid fa-star"></i> 4.8 <span>(98 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card-mid">
+                        <p class="hospital-affiliation"><i class="fa-solid fa-hospital"></i> Metro Cardiac Institute</p>
+                        <p class="hospital-affiliation"><i class="fa-solid fa-location-dot"></i> 6.8 km away</p>
+                    </div>
+                    <div class="doc-card-bottom">
+                        <button class="btn btn-outline btn-sm book-consultation-btn" data-doc="Dr. Marcus Vance" data-fee="$60">Book Consult</button>
+                        <button class="btn btn-primary btn-sm direct-call-btn" data-doc="Dr. Marcus Vance"><i class="fa-solid fa-video"></i> Video Now</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="doctor-card-item glass-card" data-spec="pediatrics">
+                    <div class="doc-card-top">
+                        <div class="doc-avatar-container">
+                            <div class="doc-avatar-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                        </div>
+                        <div class="doc-card-info">
+                            <span class="specialty-tag">Pediatrics</span>
+                            <h3>Dr. Sarah Lin</h3>
+                            <span class="availability-status busy">Busy</span>
+                            <div class="rating-rating">
+                                <i class="fa-solid fa-star"></i> 5.0 <span>(210 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card-mid">
+                        <p class="hospital-affiliation"><i class="fa-solid fa-hospital"></i> City General Hospital</p>
+                        <p class="hospital-affiliation"><i class="fa-solid fa-location-dot"></i> 2.4 km away</p>
+                    </div>
+                    <div class="doc-card-bottom">
+                        <button class="btn btn-outline btn-sm book-consultation-btn" data-doc="Dr. Sarah Lin" data-fee="$50">Book Consult</button>
+                        <button class="btn btn-primary btn-sm direct-call-btn" data-doc="Dr. Sarah Lin" disabled><i class="fa-solid fa-video"></i> Offline</button>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 4 -->
+                <div class="doctor-card-item glass-card" data-spec="neurology">
+                    <div class="doc-card-top">
+                        <div class="doc-avatar-container">
+                            <div class="doc-avatar-fallback"><i class="fa-solid fa-user-doctor"></i></div>
+                        </div>
+                        <div class="doc-card-info">
+                            <span class="specialty-tag">Neurology</span>
+                            <h3>Dr. Alok Mehta</h3>
+                            <span class="availability-status online">Available</span>
+                            <div class="rating-rating">
+                                <i class="fa-solid fa-star"></i> 4.7 <span>(84 reviews)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card-mid">
+                        <p class="hospital-affiliation"><i class="fa-solid fa-hospital"></i> St. Jude Specialty Care</p>
+                        <p class="hospital-affiliation"><i class="fa-solid fa-location-dot"></i> 4.1 km away</p>
+                    </div>
+                    <div class="doc-card-bottom">
+                        <button class="btn btn-outline btn-sm book-consultation-btn" data-doc="Dr. Alok Mehta" data-fee="$65">Book Consult</button>
+                        <button class="btn btn-primary btn-sm direct-call-btn" data-doc="Dr. Alok Mehta"><i class="fa-solid fa-video"></i> Video Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT VIEW ================= -->
+        <section id="contact-view" class="view-section container">
+            <div class="view-header text-center">
+                <span class="section-tag blue">GET IN TOUCH</span>
+                <h1>Connect With Our Support Team</h1>
+                <p>Have questions about partnerships, operations, or enterprise services? Send us a message.</p>
+            </div>
+            
+            <div class="contact-layout-grid">
+                <!-- Contacts Form -->
+                <div class="contact-form-card glass-card">
+                    <h2>Send a Message</h2>
+                    <form id="contact-feedback-form" class="sos-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" placeholder="Partnership inquiry, feedback, support request" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message Details</label>
+                            <textarea id="contact-message" placeholder="Describe your request in detail..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Secure Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- Hotlines & Address Information -->
+                <div class="contact-info-panel">
+                    <div class="hotline-cards-stack">
+                        <!-- Direct Hotline -->
+                        <div class="contact-info-card glass-card red-border">
+                            <i class="fa-solid fa-phone-volume contact-card-icon red-text"></i>
+                            <div>
+                                <h4>SOS Medical Triage</h4>
+                                <p>Call for instantaneous phone assistance with emergency doctors.</p>
+                                <a href="tel:18005550199" class="phone-link">1-800-555-0199</a>
+                            </div>
+                        </div>
+
+                        <!-- General Helpline -->
+                        <div class="contact-info-card glass-card blue-border">
+                            <i class="fa-solid fa-headset contact-card-icon blue-text"></i>
+                            <div>
+                                <h4>General Platform Support</h4>
+                                <p>Call for billing queries, doctor registration, and app issues.</p>
+                                <a href="tel:18005550155" class="phone-link">1-800-555-0155</a>
+                            </div>
+                        </div>
+
+                        <!-- Email Support -->
+                        <div class="contact-info-card glass-card green-border">
+                            <i class="fa-solid fa-envelope contact-card-icon green-text"></i>
+                            <div>
+                                <h4>Secure Email Office</h4>
+                                <p>Operational, business partnerships, and career applications.</p>
+                                <a href="mailto:support@careconnect.com" class="phone-link">support@careconnect.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Floating Footer Modals (Dynamic popups) -->
+    
+    <!-- Modal 1: Doctor Booking Appointment -->
+    <div id="booking-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3>Schedule Tele-Consultation</h3>
+                <button class="modal-close-btn" id="close-booking-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>You are scheduling an emergency virtual clinic session with <strong id="modal-doctor-name">--</strong>.</p>
+                <form id="appointment-booking-form">
+                    <div class="form-group">
+                        <label for="booking-date">Appointment Date</label>
+                        <input type="date" id="booking-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Time Slot</label>
+                        <div class="slots-grid">
+                            <button type="button" class="slot-btn" data-time="09:00 AM">09:00 AM</button>
+                            <button type="button" class="slot-btn" data-time="11:30 AM">11:30 AM</button>
+                            <button type="button" class="slot-btn active" data-time="02:00 PM">02:00 PM</button>
+                            <button type="button" class="slot-btn" data-time="04:30 PM">04:30 PM</button>
+                            <button type="button" class="slot-btn" data-time="07:00 PM">07:00 PM</button>
+                        </div>
+                    </div>
+                    <div class="modal-fee-summary">
+                        <span>Consultation Fee:</span>
+                        <strong id="modal-consultation-fee">--</strong>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Confirm Secure Appointment</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Service Detail Modal -->
+    <div id="service-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card">
+            <div class="modal-header">
+                <h3 id="service-modal-title">Service Details</h3>
+                <button class="modal-close-btn" id="close-service-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="service-modal-graphic text-center">
+                    <i class="fa-solid fa-laptop-medical modal-vector-icon"></i>
+                </div>
+                <p id="service-modal-desc" class="service-modal-desc">Detailed service description...</p>
+                <div class="modal-action-box">
+                    <a href="#emergency" class="btn btn-primary btn-full" id="service-modal-action-btn">Trigger Associated Service</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification System -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Footer -->
+    <footer class="footer-layout">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-square-h"></i></div>
+                    <span>Care<span>Connect</span></span>
+                </div>
+                <p class="brand-sub">Redefining modern emergency medical systems using secure AI routing and lightning fast communication systems.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Connect on whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" aria-label="Connect on google"><i class="fa-brands fa-google"></i></a>
+                    <a href="#" aria-label="Connect on instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-nav">
+                <h6>Core Links</h6>
+                <ul>
+                    <li><a href="#home" data-view="home-view">Dashboard</a></li>
+                    <li><a href="#services" data-view="services-view">Services Portal</a></li>
+                    <li><a href="#doctors" data-view="doctors-view">Clinician Roster</a></li>
+                    <li><a href="#emergency" data-view="emergency-view">Emergency SOS Console</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav">
+                <h6>Specialty Clinics</h6>
+                <ul>
+                    <li><a href="#doctors" data-view="doctors-view" data-filter="cardiology">Cardiology ER</a></li>
+                    <li><a href="#doctors" data-view="doctors-view" data-filter="trauma">Trauma Center</a></li>
+                    <li><a href="#doctors" data-view="doctors-view" data-filter="pediatrics">Pediatric ER</a></li>
+                    <li><a href="#doctors" data-view="doctors-view" data-filter="neurology">Stroke Unit</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav">
+                <h6>Accreditation & Compliance</h6>
+                <p class="text-xs">Care Connect complies fully with HIPAA data transfer policies and coordinates only with certified emergency services.</p>
+                <div class="hipaa-compliance-badge">
+                    <i class="fa-solid fa-shield-halved"></i> HIPAA Compliant Portal
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Care Connect Inc. All emergency systems active. Developed for high-fidelity healthcare delivery.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Main Interactivity Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
